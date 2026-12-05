@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paws-a-tively website concept</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept redesign for Paws-a-tively, a dog grooming salon at 1555 N LaSalle Dr in Chicago. Not the business's live site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23ffde7f'/%3E%3Ctext x='16' y='22' font-size='18' font-family='Arial' font-weight='700' text-anchor='middle' fill='%2317332b'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<p class="concept-note" role="note">Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.
+  <button type="button" class="linkish" data-open-about>About this concept</button>
+</p>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#/" aria-label="Paws-a-tively home">
+      <span class="brand-name">Paws-a-tively</span>
+      <span class="brand-sub">Dog grooming on LaSalle</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/services" data-nav="services">Services</a>
+      <a href="#/gallery" data-nav="gallery">Gallery</a>
+      <a href="#/visit" data-nav="visit">Visit</a>
+      <a class="btn btn-ink nav-book" href="#/book" data-nav="book">Request an appointment</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<section class="route" data-route="home" aria-labelledby="h-home">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Lincoln Park, Old Town and the Gold Coast</p>
+        <h1 id="h-home">Happy paws start here.</h1>
+        <p class="lede">Baths, brush outs, nail trims and haircuts at 1555 N LaSalle. Grooming neighborhood dogs for over 30 years.</p>
+        <p class="status" data-open-status aria-live="polite">Open Tuesday to Saturday</p>
+        <div class="cta-row">
+          <a class="btn btn-ink" href="#/book">Request an appointment</a>
+          <a class="btn btn-line" href="tel:+13129516547">Call (312) 951-6547</a>
+        </div>
+      </div>
+
+      <form class="ticket" id="quick-form" aria-labelledby="quick-title" novalidate>
+        <div class="ticket-head">
+          <span class="ticket-hole" aria-hidden="true"></span>
+          <h2 id="quick-title">Start a request</h2>
+          <p>Two taps here, the rest on the next screen.</p>
+        </div>
+        <fieldset>
+          <legend>What does your dog need?</legend>
+          <div class="chips">
+            <label><input type="radio" name="q-service" id="q-service-bath" value="Bath and brush" checked><span>Bath and brush</span></label>
+            <label><input type="radio" name="q-service" id="q-service-cut" value="Haircut"><span>Haircut</span></label>
+            <label><input type="radio" name="q-service" id="q-service-nail" value="Nail trim"><span>Nail trim</span></label>
+            <label><input type="radio" name="q-service" id="q-service-unsure" value="Not sure yet"><span>Not sure yet</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Which day suits you?</legend>
+          <div class="chips chips-days">
+            <label><input type="radio" name="q-day" id="q-day-tue" value="Tuesday" checked><span>Tue</span></label>
+            <label><input type="radio" name="q-day" id="q-day-wed" value="Wednesday"><span>Wed</span></label>
+            <label><input type="radio" name="q-day" id="q-day-thu" value="Thursday"><span>Thu</span></label>
+            <label><input type="radio" name="q-day" id="q-day-fri" value="Friday"><span>Fri</span></label>
+            <label><input type="radio" name="q-day" id="q-day-sat" value="Saturday"><span>Sat</span></label>
+          </div>
+        </fieldset>
+        <button class="btn btn-ink btn-full" type="submit">Continue</button>
+        <p class="fine">A request is not a booking. The shop confirms every appointment by phone.</p>
+      </form>
+    </div>
+  </div>
+
+  <div class="wrap block">
+    <h2 class="h-sec">What they do</h2>
+    <ul class="svc-row">
+      <li><h3>Bath and brush</h3><p>Gentle bathing and brushing for every coat.</p></li>
+      <li><h3>Haircuts</h3><p>A full haircut, shaped to your dog and how you like it kept.</p></li>
+      <li><h3>Nail trims</h3><p>Detailed nail trims that keep paws comfortable.</p></li>
+    </ul>
+    <p><a class="arrow" href="#/services">See services and how pricing works</a></p>
+  </div>
+
+  <div class="band">
+    <div class="wrap band-grid">
+      <div>
+        <h2 class="h-sec">How booking works</h2>
+        <ol class="steps">
+          <li><strong>Send a request or call.</strong> Tell the shop about your dog and the day you have in mind.</li>
+          <li><strong>The shop confirms by phone.</strong> Nothing is booked until you hear from them.</li>
+          <li><strong>Bring your dog to 1555 N LaSalle.</strong> The door is just south of North Avenue.</li>
+        </ol>
+      </div>
+      <div class="hours-card">
+        <h2 class="h-sec">Hours</h2>
+        <table class="hours" data-hours>
+          <tbody>
+            <tr><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday</th><td>8:00 AM to 3:30 PM</td></tr>
+            <tr><th scope="row">Wednesday</th><td>8:00 AM to 3:30 PM</td></tr>
+            <tr><th scope="row">Thursday</th><td>8:00 AM to 3:30 PM</td></tr>
+            <tr><th scope="row">Friday</th><td>8:00 AM to 3:30 PM</td></tr>
+            <tr><th scope="row">Saturday</th><td>8:00 AM to 2:30 PM</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap block">
+    <h2 class="h-sec">The mission</h2>
+    <p class="quote">A safe, healthy and fun place for dogs, and peace of mind for the people who love them.</p>
+    <p class="muted">From the shop's own mission statement.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="route" data-route="services" aria-labelledby="h-services" hidden>
+  <div class="wrap block page">
+    <p class="eyebrow">Services and prices</p>
+    <h1 id="h-services">Three things, done with care.</h1>
+    <p class="lede">Prices are not published online yet. Send a request or call, tell the shop your dog's breed and size, and ask.</p>
+
+    <div class="price-list">
+      <article class="price-item">
+        <div>
+          <h2>Bath and brush</h2>
+          <p>Gentle bathing and brushing. A good fit between haircuts or for short coats.</p>
+        </div>
+        <p class="price-slot">Price: ask when you call</p>
+        <a class="btn btn-line" href="#/book" data-prefill="Bath and brush">Request this</a>
+      </article>
+      <article class="price-item">
+        <div>
+          <h2>Haircut</h2>
+          <p>A full groom with a haircut. Tell the shop how you like your dog kept and bring a photo if you have one.</p>
+        </div>
+        <p class="price-slot">Price: ask when you call</p>
+        <a class="btn btn-line" href="#/book" data-prefill="Haircut">Request this</a>
+      </article>
+      <article class="price-item">
+        <div>
+          <h2>Nail trim</h2>
+          <p>A detailed nail trim. Ask the shop whether it can be done on its own or with a groom.</p>
+        </div>
+        <p class="price-slot">Price: ask when you call</p>
+        <a class="btn btn-line" href="#/book" data-prefill="Nail trim">Request this</a>
+      </article>
+    </div>
+
+    <aside class="owner-note">
+      <h2>Note for the owner</h2>
+      <p>The live site does not list prices, so this concept does not guess at them. If you share a starting price for each service by dog size, it goes in the boxes above and saves a lot of phone calls.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="route" data-route="book" aria-labelledby="h-book" hidden>
+  <div class="wrap block page page-narrow">
+    <p class="eyebrow">Request an appointment</p>
+    <h1 id="h-book">Tell the shop about your dog.</h1>
+    <p class="lede">This takes about a minute. The shop confirms by phone, and nothing is booked until they do. Prefer to talk? Call <a href="tel:+13129516547">(312) 951-6547</a>.</p>
+
+    <form class="ticket ticket-wide" id="book-form" novalidate>
+      <div class="form-error" id="book-error" role="alert" hidden></div>
+
+      <fieldset>
+        <legend>Your dog</legend>
+        <div class="grid-2">
+          <div class="field"><label for="dog-name">Dog's name</label><input id="dog-name" name="dogName" type="text" autocomplete="off" required></div>
+          <div class="field"><label for="dog-breed">Breed or mix</label><input id="dog-breed" name="breed" type="text" autocomplete="off" required></div>
+        </div>
+        <div class="field">
+          <span class="label" id="size-label">Size</span>
+          <div class="chips" role="radiogroup" aria-labelledby="size-label">
+            <label><input type="radio" name="size" id="size-s" value="Under 20 lb" checked><span>Under 20 lb</span></label>
+            <label><input type="radio" name="size" id="size-m" value="20 to 50 lb"><span>20 to 50 lb</span></label>
+            <label><input type="radio" name="size" id="size-l" value="50 to 80 lb"><span>50 to 80 lb</span></label>
+            <label><input type="radio" name="size" id="size-xl" value="Over 80 lb"><span>Over 80 lb</span></label>
+          </div>
+        </div>
+        <div class="field">
+          <span class="label" id="first-label">Has your dog been to Paws-a-tively before?</span>
+          <div class="chips" role="radiogroup" aria-labelledby="first-label">
+            <label><input type="radio" name="firstVisit" id="first-yes" value="First visit" checked><span>First visit</span></label>
+            <label><input type="radio" name="firstVisit" id="first-no" value="Returning"><span>Returning</span></label>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>The visit</legend>
+        <div class="grid-2">
+          <div class="field"><label for="b-service">Service</label>
+            <select id="b-service" name="service">
+              <option>Bath and brush</option><option>Haircut</option><option>Nail trim</option><option>Not sure yet</option>
+            </select></div>
+          <div class="field"><label for="b-day">Preferred day</label>
+            <select id="b-day" name="day">
+              <option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="b-time">Preferred time</label>
+          <select id="b-time" name="time">
+            <option>Morning</option><option>Midday</option><option>Early afternoon</option><option>Any time the shop is open</option>
+          </select>
+          <p class="hint">Open 8:00 AM to 3:30 PM Tuesday to Friday, and 8:00 AM to 2:30 PM Saturday.</p>
+        </div>
+        <div class="field"><label for="b-notes">Anything the groomer should know <span class="opt">(optional)</span></label>
+          <textarea id="b-notes" name="notes" rows="3"></textarea>
+          <p class="hint">Matting, nerves, skin trouble, the cut you like.</p>
+        </div>
+        <div class="field"><label for="b-photo">Photo of your dog's coat <span class="opt">(optional, demo)</span></label>
+          <input id="b-photo" name="photo" type="file" accept="image/*">
+          <p class="hint">Demo field. The photo is not uploaded or stored. Only the file name is kept.</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>You</legend>
+        <div class="grid-2">
+          <div class="field"><label for="o-name">Your name</label><input id="o-name" name="owner" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="o-phone">Phone</label><input id="o-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+      </fieldset>
+
+      <button class="btn btn-ink btn-full" type="submit">Send request</button>
+      <p class="fine">Concept demo. This saves the request in your browser only. It is not sent to the shop.</p>
+    </form>
+
+    <div class="done" id="book-done" hidden tabindex="-1">
+      <p class="eyebrow">Request saved</p>
+      <h2>Thanks. Here is what was saved.</h2>
+      <dl class="summary" id="book-summary"></dl>
+      <p>On the live version this would go to the shop, and they would call you to confirm. In this concept it is saved in this browser only. To book for real today, call <a href="tel:+13129516547">(312) 951-6547</a>.</p>
+      <p><button class="btn btn-line" type="button" id="book-again">Send another request</button></p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="route" data-route="gallery" aria-labelledby="h-gallery" hidden>
+  <div class="wrap block page">
+    <p class="eyebrow">Gallery</p>
+    <h1 id="h-gallery">Fresh from the table.</h1>
+    <p class="lede">This page is ready for the shop's own photos of finished grooms. None are shown yet, because the concept uses no stock photos and no photos without the owner's OK.</p>
+    <ul class="slots">
+      <li><span>Photo slot 1</span>Finished haircut, small breed</li>
+      <li><span>Photo slot 2</span>Finished haircut, doodle or poodle</li>
+      <li><span>Photo slot 3</span>Bath and brush, long coat</li>
+      <li><span>Photo slot 4</span>Before and after pair</li>
+      <li><span>Photo slot 5</span>The grooming room</li>
+      <li><span>Photo slot 6</span>The storefront on LaSalle</li>
+    </ul>
+    <p>The shop posts grooms on Instagram at <a href="https://www.instagram.com/pawsatively.chicago/" rel="noopener">@pawsatively.chicago</a>.</p>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="route" data-route="visit" aria-labelledby="h-visit" hidden>
+  <div class="wrap block page">
+    <p class="eyebrow">Visit</p>
+    <h1 id="h-visit">1555 N LaSalle Dr.</h1>
+    <p class="lede">Just south of North Avenue, where Old Town meets the Gold Coast and Lincoln Park.</p>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h2>Address</h2>
+        <address>Paws-a-tively<br>1555 N LaSalle Dr<br>Chicago, IL 60610</address>
+        <p><a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=Paws-a-tively%2C+1555+N+La+Salle+Dr%2C+Chicago%2C+IL+60610" rel="noopener">Get directions</a></p>
+        <h2>Phone</h2>
+        <p class="big-phone"><a href="tel:+13129516547">(312) 951-6547</a></p>
+        <p><button type="button" class="btn btn-line" data-copy="(312) 951-6547">Copy number</button></p>
+        <p class="status" data-open-status aria-live="polite">Open Tuesday to Saturday</p>
+      </div>
+      <div class="hours-card">
+        <h2>Hours</h2>
+        <table class="hours" data-hours>
+          <tbody>
+            <tr><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday</th><td>8:00 AM to 3:30 PM</td></tr>
+            <tr><th scope="row">Wednesday</th><td>8:00 AM to 3:30 PM</td></tr>
+            <tr><th scope="row">Thursday</th><td>8:00 AM to 3:30 PM</td></tr>
+            <tr><th scope="row">Friday</th><td>8:00 AM to 3:30 PM</td></tr>
+            <tr><th scope="row">Saturday</th><td>8:00 AM to 2:30 PM</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <p class="muted">Hours as shown on the shop's Google listing. Holiday hours may differ, so call ahead.</p>
+      </div>
+    </div>
+    <p>Reviews live on <a href="https://www.google.com/maps/search/?api=1&amp;query=Paws-a-tively%2C+1555+N+La+Salle+Dr%2C+Chicago%2C+IL+60610" rel="noopener">Google</a> and <a href="https://www.yelp.com/biz/paws-a-tively-chicago" rel="noopener">Yelp</a>.</p>
+  </div>
+</section>
+
+<!-- ADMIN -->
+<section class="route" data-route="admin" aria-labelledby="h-admin" hidden>
+  <div class="wrap block page">
+    <p class="eyebrow">Demo inbox</p>
+    <h1 id="h-admin">Appointment requests</h1>
+    <p class="lede">This is a demo of the staff inbox. It shows requests saved in this browser only. A live version would sit behind a real staff login.</p>
+    <div id="admin-list" class="admin-list"></div>
+    <p><button type="button" class="btn btn-line" id="admin-clear">Clear all demo requests</button></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand-name">Paws-a-tively</p>
+      <p>1555 N LaSalle Dr, Chicago, IL 60610<br><a href="tel:+13129516547">(312) 951-6547</a></p>
+    </div>
+    <div>
+      <p>Tuesday to Friday, 8:00 AM to 3:30 PM<br>Saturday, 8:00 AM to 2:30 PM<br>Closed Sunday and Monday</p>
+    </div>
+    <div>
+      <p><a href="https://www.instagram.com/pawsatively.chicago/" rel="noopener">Instagram</a><br><a href="#/admin">Staff inbox (demo)</a><br><button type="button" class="linkish" data-open-about>About this concept</button></p>
+    </div>
+  </div>
+  <p class="wrap concept-foot">Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+</footer>
+
+<nav class="action-bar" aria-label="Quick actions">
+  <a href="tel:+13129516547">Call</a>
+  <a class="primary" href="#/book">Book</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Paws-a-tively%2C+1555+N+La+Salle+Dr%2C+Chicago%2C+IL+60610" rel="noopener">Directions</a>
+</nav>
+
+<dialog class="about" id="about" aria-labelledby="about-title">
+  <div class="about-head">
+    <h2 id="about-title">About this concept</h2>
+    <button type="button" class="about-close" data-close-about aria-label="Close">Close</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Concept notes">
+    <button role="tab" id="tab-today" aria-controls="panel-today" aria-selected="true">Today</button>
+    <button role="tab" id="tab-changed" aria-controls="panel-changed" aria-selected="false" tabindex="-1">What changed</button>
+    <button role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1">Plan</button>
+    <button role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">Questions</button>
+  </div>
+
+  <div role="tabpanel" id="panel-today" aria-labelledby="tab-today" tabindex="0">
+    <p>The shop has what a website cannot buy: over 30 years in the neighborhood and a long record of reviews on Google and Yelp. The current site, pawsatively109.com, just does not show it yet. Seen on a phone on December 4, 2026:</p>
+    <div class="before">
+      <figure><img src="img/before-mobile-top.webp" width="360" height="470" loading="lazy" alt="Top of the current Paws-a-tively site on a phone: the name, a template photo of a dog in a robe, then the address and phone number as plain text."><figcaption>Top of the current site</figcaption></figure>
+      <figure><img src="img/before-mobile-services.webp" width="360" height="200" loading="lazy" alt="The Our Services section of the current site: one general sentence and no list of services."><figcaption>The services section</figcaption></figure>
+    </div>
+    <ul>
+      <li>It says "Book your appointment today" but there is no button, form or tappable phone number to do it.</li>
+      <li>No hours anywhere. Google shows them, the site does not.</li>
+      <li>Services get one general sentence. No list, no prices.</li>
+      <li>The photos are the builder's template images, not the shop or its dogs.</li>
+      <li>The reviews section reads "Reviews coming soon" while the shop has plenty of real ones on Google and Yelp.</li>
+      <li>Built on GoDaddy's website builder. No link to the shop's Instagram.</li>
+    </ul>
+    <p><strong>Biggest leak:</strong> a visitor who is ready to book has nothing to tap.</p>
+  </div>
+
+  <div role="tabpanel" id="panel-changed" aria-labelledby="tab-changed" tabindex="0" hidden>
+    <ul>
+      <li><strong>Booking comes first.</strong> A one minute request form asks what a groomer needs to know: breed, size, service, day. On a phone, Call, Book and Directions stay at the bottom of the screen.</li>
+      <li><strong>Hours on every page,</strong> with a line that says whether the shop is open right now.</li>
+      <li><strong>Services are named.</strong> Prices are left as open boxes for the owner to fill in.</li>
+      <li><strong>No template photos.</strong> The gallery is laid out and waiting for the shop's own grooms.</li>
+      <li><strong>A staff inbox</strong> at <a href="#/admin" data-close-about>#/admin</a> shows how requests would arrive.</li>
+    </ul>
+    <p><strong>What is wired:</strong> phone links, directions, the open now line, and the form saving to this browser. <strong>What is not:</strong> nothing is sent to the shop, no photo is uploaded, and there is no live calendar. The shop has no online booking provider today, so the form is a request, confirmed by phone.</p>
+  </div>
+
+  <div role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" tabindex="0" hidden>
+    <ol>
+      <li>Fifteen minutes in person to walk through this and collect corrections.</li>
+      <li>Owner supplies photos of finished grooms, starting prices and any policies.</li>
+      <li>Requests get wired to the shop by email or text, with a real login for the inbox.</li>
+      <li>Add the business details search engines read, and connect the site to the Google listing.</li>
+      <li>Point pawsatively109.com at the new site, or pick a simpler address.</li>
+    </ol>
+    <p><strong>Jason's proposal, open to adjust:</strong> one flat fee for the build and launch, plus a small monthly amount for hosting and changes such as holiday hours. If it suits the shop, part of the fee could be taken as grooming credit.</p>
+  </div>
+
+  <div role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" tabindex="0" hidden>
+    <ul>
+      <li>Are the hours on Google right, and do any change by season?</li>
+      <li>What are your starting prices by size for a bath, a haircut and a nail trim?</li>
+      <li>Do you take walk-ins for nail trims?</li>
+      <li>Do you groom cats, or dogs only?</li>
+      <li>Any vaccination, cancellation or late pickup policies people should see before they book?</li>
+      <li>Who should requests go to, and would you rather get them by text or email?</li>
+      <li>Would you like the groomers named on the site?</li>
+      <li>What does the 109 in the web address stand for?</li>
+    </ul>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
