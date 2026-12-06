@@ -294,6 +294,44 @@
     });
   }
 
+  /* ---------- gallery photo viewer ---------- */
+  function initGallery() {
+    var dlg = $('#lightbox');
+    var shots = $all('.shot');
+    if (!dlg || !shots.length) { return; }
+    var img = $('#lb-img'), title = $('#lb-title'), src = $('#lb-src'), count = $('#lb-count');
+    var at = 0, opener = null;
+    function show(i) {
+      at = (i + shots.length) % shots.length;
+      var b = shots[at], thumb = $('img', b);
+      img.width = +b.getAttribute('data-w'); img.height = +b.getAttribute('data-h');
+      img.src = b.getAttribute('data-full');
+      img.alt = thumb.alt;
+      title.textContent = $('.shot-title', b).textContent;
+      src.textContent = $('.shot-src', b).textContent + '. Preview photo.';
+      count.textContent = (at + 1) + ' of ' + shots.length;
+    }
+    function close() { if (dlg.open) { dlg.close(); } else { dlg.removeAttribute('open'); } }
+    shots.forEach(function (b, i) {
+      b.addEventListener('click', function () {
+        opener = b;
+        show(i);
+        if (typeof dlg.showModal === 'function') { dlg.showModal(); } else { dlg.setAttribute('open', ''); }
+      });
+    });
+    $('[data-lb-prev]', dlg).addEventListener('click', function () { show(at - 1); });
+    $('[data-lb-next]', dlg).addEventListener('click', function () { show(at + 1); });
+    $('[data-lb-close]', dlg).addEventListener('click', close);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) { close(); } });
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(at - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(at + 1); }
+    });
+    dlg.addEventListener('close', function () { if (opener) { opener.focus(); opener = null; } });
+    /* leaving the gallery, for example with the back button, shuts the viewer */
+    window.addEventListener('hashchange', close);
+  }
+
   /* ---------- copy number ---------- */
   function initCopy() {
     $all('[data-copy]').forEach(function (b) {
@@ -311,6 +349,7 @@
   initBook();
   initAdmin();
   initAbout();
+  initGallery();
   initCopy();
   window.addEventListener('hashchange', showRoute);
   showRoute();

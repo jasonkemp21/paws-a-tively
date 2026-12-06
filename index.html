@@ -94,6 +94,18 @@
     <p><a class="arrow" href="#/services">See services and how pricing works</a></p>
   </div>
 
+  <div class="wrap block">
+    <h2 class="h-sec">Fresh from the table</h2>
+    <ul class="strip">
+      <li><a href="#/gallery" aria-label="Open the gallery. Head tilt"><img src="img/dogs/thumb/head-tilt.webp" width="560" height="747" loading="lazy" alt="Brown curly doodle tilting its head, wearing an orange bandana."></a></li>
+      <li><a href="#/gallery" aria-label="Open the gallery. Pink bows"><img src="img/dogs/thumb/pink-bows.webp" width="560" height="747" loading="lazy" alt="Black and white dog with long curly ears and pink bows, sitting on a grooming table in the shop."></a></li>
+      <li><a href="#/gallery" aria-label="Open the gallery. Big smile"><img src="img/dogs/thumb/big-smile.webp" width="560" height="747" loading="lazy" alt="Dark brown curly doodle with a red bandana, sitting on a wood floor with its mouth open."></a></li>
+      <li><a href="#/gallery" aria-label="Open the gallery. Brushed out"><img src="img/dogs/thumb/brushed-out.webp" width="560" height="747" loading="lazy" alt="Small golden dog with a long brushed coat, sitting on a grooming table."></a></li>
+    </ul>
+    <p class="muted">Preview photos that customers posted on Yelp and Google.</p>
+    <p><a class="arrow" href="#/gallery">See the gallery</a></p>
+  </div>
+
   <div class="band">
     <div class="wrap band-grid">
       <div>
@@ -258,16 +270,86 @@
   <div class="wrap block page">
     <p class="eyebrow">Gallery</p>
     <h1 id="h-gallery">Fresh from the table.</h1>
-    <p class="lede">This page is ready for the shop's own photos of finished grooms. None are shown yet, because the concept uses no stock photos and no photos without the owner's OK.</p>
-    <ul class="slots">
-      <li><span>Photo slot 1</span>Finished haircut, small breed</li>
-      <li><span>Photo slot 2</span>Finished haircut, doodle or poodle</li>
-      <li><span>Photo slot 3</span>Bath and brush, long coat</li>
-      <li><span>Photo slot 4</span>Before and after pair</li>
-      <li><span>Photo slot 5</span>The grooming room</li>
-      <li><span>Photo slot 6</span>The storefront on LaSalle</li>
+    <p class="lede">Eighteen dogs from the shop's Yelp and Google pages. Tap a photo to see it larger.</p>
+    <p class="photo-note"><strong>Preview photos.</strong> Happy customers posted these on the shop's Yelp and Google pages. They are here to show how the page would look. The live site would use the shop's own photos, or these with each owner's OK.</p>
+    <ul class="shots" id="shots">
+      <li><button type="button" class="shot" data-full="img/dogs/pink-bows.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/pink-bows.webp" width="560" height="747" loading="lazy" alt="Black and white dog with long curly ears and pink bows, sitting on a grooming table in the shop.">
+        <span class="shot-cap"><span class="shot-title">Pink bows</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/head-tilt.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/head-tilt.webp" width="560" height="747" loading="lazy" alt="Brown curly doodle tilting its head, wearing an orange bandana.">
+        <span class="shot-cap"><span class="shot-title">Head tilt</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/big-smile.webp" data-w="900" data-h="1200">
+        <img src="img/dogs/thumb/big-smile.webp" width="560" height="747" loading="lazy" alt="Dark brown curly doodle with a red bandana, sitting on a wood floor with its mouth open.">
+        <span class="shot-cap"><span class="shot-title">Big smile</span><span class="shot-src">Posted on Google</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/ribbon-ears.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/ribbon-ears.webp" width="560" height="747" loading="lazy" alt="Brown and white spaniel with ribbon bows on both ears, sitting up for the camera.">
+        <span class="shot-cap"><span class="shot-title">Ribbons on both ears</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/white-doodle.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/white-doodle.webp" width="560" height="747" loading="lazy" alt="White doodle with a smooth trimmed face and a red bandana.">
+        <span class="shot-cap"><span class="shot-title">Red bandana</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/bow-tie.webp" data-w="897" data-h="1200">
+        <img src="img/dogs/thumb/bow-tie.webp" width="560" height="750" loading="lazy" alt="Red curly poodle with a blue gingham bow tie, lying on a blanket.">
+        <span class="shot-cap"><span class="shot-title">Bow tie</span><span class="shot-src">Posted on Google</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/brushed-out.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/brushed-out.webp" width="560" height="747" loading="lazy" alt="Small golden dog with a long brushed coat, sitting on a grooming table.">
+        <span class="shot-cap"><span class="shot-title">Brushed out</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/on-the-grass.webp" data-w="942" data-h="1000">
+        <img src="img/dogs/thumb/on-the-grass.webp" width="560" height="594" loading="lazy" alt="Black, tan and white doodle sitting by a lawn with its tongue out, wearing a patterned bandana.">
+        <span class="shot-cap"><span class="shot-title">Out on the grass</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/holiday-bandana.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/holiday-bandana.webp" width="560" height="747" loading="lazy" alt="Apricot poodle with fluffy ears and a green holiday bandana.">
+        <span class="shot-cap"><span class="shot-title">Holiday bandana</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/green-bandana.webp" data-w="900" data-h="1200">
+        <img src="img/dogs/thumb/green-bandana.webp" width="560" height="747" loading="lazy" alt="Close up of a small gray and tan dog with a neat face trim and a green bandana.">
+        <span class="shot-cap"><span class="shot-title">Green bandana</span><span class="shot-src">Posted on Google</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/round-and-fluffy.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/round-and-fluffy.webp" width="560" height="747" loading="lazy" alt="White dog with black ears and a rounded trim, sitting on a grooming table.">
+        <span class="shot-cap"><span class="shot-title">Round and fluffy</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/polka-dots.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/polka-dots.webp" width="560" height="747" loading="lazy" alt="Small tan and white dog with a trimmed face and a polka dot bandana, sitting on a car seat.">
+        <span class="shot-cap"><span class="shot-title">Polka dots</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/paw-print-wall.webp" data-w="746" data-h="1000">
+        <img src="img/dogs/thumb/paw-print-wall.webp" width="560" height="751" loading="lazy" alt="Gray and white fluffy dog with bows, sitting on a grooming table. Paw prints are painted on the shop wall.">
+        <span class="shot-cap"><span class="shot-title">By the paw print wall</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/teal-bow.webp" data-w="900" data-h="1200">
+        <img src="img/dogs/thumb/teal-bow.webp" width="560" height="747" loading="lazy" alt="Small cream and gray dog with a teal bow on its head, sitting on a car seat.">
+        <span class="shot-cap"><span class="shot-title">Teal bow</span><span class="shot-src">Posted on Google</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/red-bows.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/red-bows.webp" width="560" height="747" loading="lazy" alt="Brown curly doodle with red bows on its ears, sitting on a wood floor.">
+        <span class="shot-cap"><span class="shot-title">Red bows</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/bows-to-match.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/bows-to-match.webp" width="560" height="747" loading="lazy" alt="Small white dog with pink bows by each ear, sitting on a grooming table.">
+        <span class="shot-cap"><span class="shot-title">Bows to match</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/back-on-the-bed.webp" data-w="900" data-h="1200">
+        <img src="img/dogs/thumb/back-on-the-bed.webp" width="560" height="747" loading="lazy" alt="Small black and tan dog with a red patterned bandana, sitting on a fluffy dog bed.">
+        <span class="shot-cap"><span class="shot-title">Back on the bed</span><span class="shot-src">Posted on Google</span></span>
+      </button></li>
+      <li><button type="button" class="shot" data-full="img/dogs/glossy-black.webp" data-w="750" data-h="1000">
+        <img src="img/dogs/thumb/glossy-black.webp" width="560" height="747" loading="lazy" alt="Black dog with a white chest standing on a grooming table in the shop.">
+        <span class="shot-cap"><span class="shot-title">Glossy black coat</span><span class="shot-src">Posted on Yelp</span></span>
+      </button></li>
     </ul>
-    <p>The shop posts grooms on Instagram at <a href="https://www.instagram.com/pawsatively.chicago/" rel="noopener">@pawsatively.chicago</a>.</p>
+    <div class="cta-row">
+      <a class="btn btn-ink" href="#/book">Request an appointment</a>
+      <a class="btn btn-line" href="https://www.instagram.com/pawsatively.chicago/" rel="noopener">More on Instagram</a>
+    </div>
   </div>
 </section>
 
@@ -376,7 +458,7 @@
       <li><strong>Booking comes first.</strong> A one minute request form asks what a groomer needs to know: breed, size, service, day. On a phone, Call, Book and Directions stay at the bottom of the screen.</li>
       <li><strong>Hours on every page,</strong> with a line that says whether the shop is open right now.</li>
       <li><strong>Services are named.</strong> Prices are left as open boxes for the owner to fill in.</li>
-      <li><strong>No template photos.</strong> The gallery is laid out and waiting for the shop's own grooms.</li>
+      <li><strong>Real dogs in place of template photos.</strong> The <a href="#/gallery" data-close-about>gallery</a> shows 18 photos that customers posted on the shop's Yelp and Google pages. They are a preview. The live site would use the shop's own photos.</li>
       <li><strong>A staff inbox</strong> at <a href="#/admin" data-close-about>#/admin</a> shows how requests would arrive.</li>
     </ul>
     <p><strong>What is wired:</strong> phone links, directions, the open now line, and the form saving to this browser. <strong>What is not:</strong> nothing is sent to the shop, no photo is uploaded, and there is no live calendar. The shop has no online booking provider today, so the form is a request, confirmed by phone.</p>
@@ -385,7 +467,7 @@
   <div role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" tabindex="0" hidden>
     <ol>
       <li>Fifteen minutes in person to walk through this and collect corrections.</li>
-      <li>Owner supplies photos of finished grooms, starting prices and any policies.</li>
+      <li>Owner supplies photos of finished grooms to replace the preview photos, plus starting prices and any policies.</li>
       <li>Requests get wired to the shop by email or text, with a real login for the inbox.</li>
       <li>Add the business details search engines read, and connect the site to the Google listing.</li>
       <li>Point pawsatively109.com at the new site, or pick a simpler address.</li>
@@ -402,8 +484,24 @@
       <li>Any vaccination, cancellation or late pickup policies people should see before they book?</li>
       <li>Who should requests go to, and would you rather get them by text or email?</li>
       <li>Would you like the groomers named on the site?</li>
+      <li>Do you have your own photos of finished grooms, and would customers be glad to see their dogs on the site?</li>
       <li>What does the 109 in the web address stand for?</li>
     </ul>
+  </div>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+  <div class="lb-bar">
+    <p class="lb-count" id="lb-count" aria-live="polite"></p>
+    <button type="button" class="about-close" data-lb-close>Close</button>
+  </div>
+  <figure class="lb-fig">
+    <img id="lb-img" src="" alt="">
+    <figcaption><strong id="lb-title"></strong> <span id="lb-src"></span></figcaption>
+  </figure>
+  <div class="lb-nav">
+    <button type="button" class="btn btn-line" data-lb-prev>Previous</button>
+    <button type="button" class="btn btn-ink" data-lb-next>Next</button>
   </div>
 </dialog>
 

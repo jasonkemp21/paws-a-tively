@@ -52,22 +52,52 @@ walk-ins, awards and review quotes.
 
 ## Photos
 
-The concept ships with no photos of dogs or people. The current site uses template images, so
-there was nothing of the shop's own to preview.
+The gallery shows 18 photos of dogs, and the home page repeats four of them. They are preview
+photos. Customers posted them on the shop's Yelp page (13 photos) and on its Google listing
+(5 photos). They were collected on December 6, 2026.
 
-Replace before launch:
+How they were chosen:
 
-1. Gallery slot 1: finished haircut, small breed. Replace with owner-supplied photo before launch.
-2. Gallery slot 2: finished haircut, doodle or poodle. Replace with owner-supplied photo before launch.
-3. Gallery slot 3: bath and brush, long coat. Replace with owner-supplied photo before launch.
-4. Gallery slot 4: before and after pair. Replace with owner-supplied photo before launch.
-5. Gallery slot 5: the grooming room. Replace with owner-supplied photo before launch.
-6. Gallery slot 6: the storefront on LaSalle. Replace with owner-supplied photo before launch.
-7. `img/before-mobile-top.webp` and `img/before-mobile-services.webp`: screenshots of the current
-   site, shown only inside the About panel. Remove with the About panel before launch.
+- Only photos from customers who left 4 or 5 stars, plus one posted on Yelp without a review
+  whose caption is plainly happy. Photos from low rated reviews were left out.
+- Dogs only. No photo shows a person.
+- No customer names are shown. Each photo is credited to the site it came from.
+- Camera and location data were stripped when the files were resized.
 
+These photos belong to the people who took them. They are here so the owner can see how the
+page would look. Replace every one with an owner-supplied photo before launch, or get that
+customer's OK to keep it.
+
+| File | From | What it shows |
+| --- | --- | --- |
+| `img/dogs/pink-bows.webp` | Yelp | Black and white dog with long curly ears and pink bows, sitting on a grooming table in the shop. |
+| `img/dogs/head-tilt.webp` | Yelp | Brown curly doodle tilting its head, wearing an orange bandana. |
+| `img/dogs/big-smile.webp` | Google | Dark brown curly doodle with a red bandana, sitting on a wood floor with its mouth open. |
+| `img/dogs/ribbon-ears.webp` | Yelp | Brown and white spaniel with ribbon bows on both ears, sitting up for the camera. |
+| `img/dogs/white-doodle.webp` | Yelp | White doodle with a smooth trimmed face and a red bandana. |
+| `img/dogs/bow-tie.webp` | Google | Red curly poodle with a blue gingham bow tie, lying on a blanket. |
+| `img/dogs/brushed-out.webp` | Yelp | Small golden dog with a long brushed coat, sitting on a grooming table. |
+| `img/dogs/on-the-grass.webp` | Yelp | Black, tan and white doodle sitting by a lawn with its tongue out, wearing a patterned bandana. |
+| `img/dogs/holiday-bandana.webp` | Yelp | Apricot poodle with fluffy ears and a green holiday bandana. |
+| `img/dogs/green-bandana.webp` | Google | Close up of a small gray and tan dog with a neat face trim and a green bandana. |
+| `img/dogs/round-and-fluffy.webp` | Yelp | White dog with black ears and a rounded trim, sitting on a grooming table. |
+| `img/dogs/polka-dots.webp` | Yelp | Small tan and white dog with a trimmed face and a polka dot bandana, sitting on a car seat. |
+| `img/dogs/paw-print-wall.webp` | Yelp | Gray and white fluffy dog with bows, sitting on a grooming table. Paw prints are painted on the shop wall. |
+| `img/dogs/teal-bow.webp` | Google | Small cream and gray dog with a teal bow on its head, sitting on a car seat. |
+| `img/dogs/red-bows.webp` | Yelp | Brown curly doodle with red bows on its ears, sitting on a wood floor. |
+| `img/dogs/bows-to-match.webp` | Yelp | Small white dog with pink bows by each ear, sitting on a grooming table. |
+| `img/dogs/back-on-the-bed.webp` | Google | Small black and tan dog with a red patterned bandana, sitting on a fluffy dog bed. |
+| `img/dogs/glossy-black.webp` | Yelp | Black dog with a white chest standing on a grooming table in the shop. |
+
+Each photo also has a smaller copy in `img/dogs/thumb/` with the same name, used in the grids.
+
+`img/before-mobile-top.webp` and `img/before-mobile-services.webp` are screenshots of the current
+site, shown only inside the About panel. Remove them with the About panel before launch.
+
+To change the gallery, edit the list in `index.html` under `<!-- GALLERY -->`. Each photo is one
+`<li>` with the large file, the small file, the alt text and the caption. Save new photos as
+`.webp`, about 1200 px on the long side for the large copy and 560 px wide for the small one.
 Any photo that shows a groomer or a customer needs the owner's OK and that person's OK first.
-Save photos as `.webp`, about 1200 px wide, and give each one alt text.
 
 ## What is a demo
 
@@ -90,7 +120,8 @@ All paths are relative, so it works from a project URL.
 ## Launch checklist
 
 - [ ] Owner confirms hours, services, prices and policies
-- [ ] Owner supplies photos, with consent for anyone identifiable
+- [ ] Replace the 18 preview photos in `img/dogs/` with the owner's own, or get each customer's OK
+- [ ] Owner supplies any other photos, with consent for anyone identifiable
 - [ ] Remove the concept notes, the About panel and the `noindex` meta tag
 - [ ] Add LocalBusiness schema. Schema.org has no pet groomer subtype, so use the plain
       `LocalBusiness` type with the name, address, phone and opening hours
